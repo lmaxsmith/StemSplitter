@@ -1,0 +1,179 @@
+{
+  "_comment": "Every file the installer fetches. Model URLs follow audio-separator 0.48.0 (mirror release first). 'mutable' files track a branch upstream: size/sha256 are advisory, verify loosely. ffmpeg uses a rolling release URL, so it has no pinned hash.",
+  "models": [
+    {
+      "file": "download_checks.json",
+      "url": "https://raw.githubusercontent.com/TRvlvr/application_data/main/filelists/download_checks.json",
+      "size": 28267,
+      "sha256": "d3622e1fa19c161d3cf704927711b453d593a3f1eb0f2e0838c3136907935151",
+      "optional_for": null,
+      "credit": "UVR (TRvlvr/application_data)",
+      "mutable": true
+    },
+    {
+      "file": "bs_roformer_vocals_resurrection_unwa.ckpt",
+      "url": "https://github.com/nomadkaraoke/python-audio-separator/releases/download/model-configs/bs_roformer_vocals_resurrection_unwa.ckpt",
+      "size": 204510749,
+      "sha256": "9dbfe5cb572e4ed32a15ec727d7bd06c8d7aba97509e6fda5bc008bb1e0b2dd5",
+      "optional_for": null,
+      "credit": "unwa"
+    },
+    {
+      "file": "config_bs_roformer_vocals_resurrection_unwa.yaml",
+      "url": "https://github.com/nomadkaraoke/python-audio-separator/releases/download/model-configs/config_bs_roformer_vocals_resurrection_unwa.yaml",
+      "size": 2348,
+      "sha256": "7d6010fdc12a4919c886b099b2567ec475ae2fa8b0acf438bd83385bc0cb31d9",
+      "optional_for": null,
+      "credit": "unwa"
+    },
+    {
+      "file": "melband_roformer_big_beta6x.ckpt",
+      "url": "https://github.com/nomadkaraoke/python-audio-separator/releases/download/model-configs/melband_roformer_big_beta6x.ckpt",
+      "size": 1708527586,
+      "sha256": "e16d702f4e20f13d60b293541c1dea75cb4414a5846b36780e28ef70352a4e5c",
+      "optional_for": null,
+      "credit": "unwa"
+    },
+    {
+      "file": "config_melbandroformer_big_beta6x.yaml",
+      "url": "https://github.com/nomadkaraoke/python-audio-separator/releases/download/model-configs/config_melbandroformer_big_beta6x.yaml",
+      "size": 1724,
+      "sha256": "42a037e9d80dc1dbc91005047cd20f4afe7c1267163fc878a9fbaf6be21959f3",
+      "optional_for": null,
+      "credit": "unwa"
+    },
+    {
+      "file": "bs_roformer_vocals_revive_v2_unwa.ckpt",
+      "url": "https://github.com/nomadkaraoke/python-audio-separator/releases/download/model-configs/bs_roformer_vocals_revive_v2_unwa.ckpt",
+      "size": 639326600,
+      "sha256": "58098850c882a7472dad39f99fb8040ce6eaafe671cfe9881d89aea276bbb5f5",
+      "optional_for": null,
+      "credit": "unwa"
+    },
+    {
+      "file": "config_bs_roformer_vocals_revive_unwa.yaml",
+      "url": "https://github.com/nomadkaraoke/python-audio-separator/releases/download/model-configs/config_bs_roformer_vocals_revive_unwa.yaml",
+      "size": 2382,
+      "sha256": "6b9d5fb6aeda6b0941f937e4e4883643e3187331ff403fb820c7aa6af4b02dbb",
+      "optional_for": null,
+      "credit": "unwa"
+    },
+    {
+      "file": "mel_band_roformer_kim_ft2_bleedless_unwa.ckpt",
+      "url": "https://github.com/nomadkaraoke/python-audio-separator/releases/download/model-configs/mel_band_roformer_kim_ft2_bleedless_unwa.ckpt",
+      "size": 913101368,
+      "sha256": "3c450bd66a98b49dd03231fc5ebb84121eef8418236b179423c2b171d62b04d9",
+      "optional_for": null,
+      "credit": "unwa (fine-tune of Kim Vocal model)"
+    },
+    {
+      "file": "config_mel_band_roformer_kim_ft_unwa.yaml",
+      "url": "https://github.com/nomadkaraoke/python-audio-separator/releases/download/model-configs/config_mel_band_roformer_kim_ft_unwa.yaml",
+      "size": 1721,
+      "sha256": "c910a0b1493fd3f9cee7a576a7498e44e660510dcaaf5d0d50d5363dde1d0010",
+      "optional_for": null,
+      "credit": "unwa"
+    },
+    {
+      "file": "mel_band_roformer_karaoke_aufr33_viperx_sdr_10.1956.ckpt",
+      "url": "https://github.com/nomadkaraoke/python-audio-separator/releases/download/model-configs/mel_band_roformer_karaoke_aufr33_viperx_sdr_10.1956.ckpt",
+      "size": 913096801,
+      "sha256": "1de20d459332fe8869aeb01327a31df0032262706e1365114e852dc271779813",
+      "optional_for": "lead_backing",
+      "credit": "aufr33 and viperx"
+    },
+    {
+      "file": "mel_band_roformer_karaoke_aufr33_viperx_sdr_10.1956_config.yaml",
+      "url": "https://github.com/nomadkaraoke/python-audio-separator/releases/download/model-configs/mel_band_roformer_karaoke_aufr33_viperx_sdr_10.1956_config.yaml",
+      "size": 1726,
+      "sha256": "b35077d94861f068097cce1a5e54633c055e7dcc2613eade4e4dc7c7c9c3f48b",
+      "optional_for": null,
+      "credit": "aufr33 and viperx"
+    },
+    {
+      "file": "mel_band_roformer_karaoke_gabox_v2.ckpt",
+      "url": "https://github.com/nomadkaraoke/python-audio-separator/releases/download/model-configs/mel_band_roformer_karaoke_gabox_v2.ckpt",
+      "size": 913090472,
+      "sha256": "ec34be50327aeaf1a996c27977f5c30d1ac80c0076d69683d3e5184c31ea29d3",
+      "optional_for": "lead_backing",
+      "credit": "Gabox"
+    },
+    {
+      "file": "config_mel_band_roformer_karaoke_gabox.yaml",
+      "url": "https://github.com/nomadkaraoke/python-audio-separator/releases/download/model-configs/config_mel_band_roformer_karaoke_gabox.yaml",
+      "size": 1811,
+      "sha256": "16b726891076fd0bebab9ce038240b51afb22b04eac6026a7f0356178dcb65b7",
+      "optional_for": null,
+      "credit": "Gabox"
+    },
+    {
+      "file": "mel_band_roformer_karaoke_becruily.ckpt",
+      "url": "https://github.com/nomadkaraoke/python-audio-separator/releases/download/model-configs/mel_band_roformer_karaoke_becruily.ckpt",
+      "size": 1719139254,
+      "sha256": "d3aa262ac01df870b9fc033e9c7b6cad33fe04fc9c148b6c40841326a515a0e0",
+      "optional_for": "lead_backing",
+      "credit": "becruily"
+    },
+    {
+      "file": "config_mel_band_roformer_karaoke_becruily.yaml",
+      "url": "https://github.com/nomadkaraoke/python-audio-separator/releases/download/model-configs/config_mel_band_roformer_karaoke_becruily.yaml",
+      "size": 1724,
+      "sha256": "cd37b0dcc285fc22d88090415722ac7127ee1d9ea2f3346c3b8d8fcc61e0c74b",
+      "optional_for": null,
+      "credit": "becruily"
+    },
+    {
+      "file": "BS-Roformer-SW.ckpt",
+      "url": "https://github.com/nomadkaraoke/python-audio-separator/releases/download/model-configs/BS-Roformer-SW.ckpt",
+      "size": 699412152,
+      "sha256": "24e7d35ee9c64415673d3fd33e06a67cac2c103c5df6267ba1576459c775916e",
+      "optional_for": null,
+      "credit": "jarredou"
+    },
+    {
+      "file": "BS-Roformer-SW.yaml",
+      "url": "https://github.com/nomadkaraoke/python-audio-separator/releases/download/model-configs/BS-Roformer-SW.yaml",
+      "size": 4653,
+      "sha256": "b558996f1e25eb48798bd6502505a5de94c4f966d6edfb1a0420f06cc40b501a",
+      "optional_for": null,
+      "credit": "jarredou"
+    },
+    {
+      "file": "MDX23C-DrumSep-aufr33-jarredou.ckpt",
+      "url": "https://github.com/nomadkaraoke/python-audio-separator/releases/download/model-configs/MDX23C-DrumSep-aufr33-jarredou.ckpt",
+      "size": 437652699,
+      "sha256": "d2a4aa53eb584d21eead358a4e66d1882ad182911be018f052b5da73be9096d0",
+      "optional_for": "drum_parts",
+      "credit": "aufr33 and jarredou"
+    },
+    {
+      "file": "config_drumsep_mdx23c.yaml",
+      "url": "https://github.com/nomadkaraoke/python-audio-separator/releases/download/model-configs/config_drumsep_mdx23c.yaml",
+      "size": 2417,
+      "sha256": "17d1649a227f841165bdb4c11a42082898192a1ea3ceab7e7e0b9293d6589dd6",
+      "optional_for": null,
+      "credit": "aufr33 and jarredou"
+    }
+  ],
+  "ffmpeg": {
+    "url": "https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-n8.1-latest-win64-lgpl-shared-8.1.zip",
+    "sha256": null,
+    "approx_size": 81600000,
+    "license": "LGPL-2.1+ (no --enable-gpl)",
+    "source": "https://github.com/BtbN/FFmpeg-Builds",
+    "note": "rolling 'latest' tag; hash changes with each rebuild. Installer must check 'ffmpeg -version' has no --enable-gpl after extraction. Extract so ffmpeg.exe and its DLLs sit in ffmpeg\\bin."
+  },
+  "uv": {
+    "version": "0.13.10",
+    "url": "https://github.com/astral-sh/uv/releases/download/0.13.10/uv-x86_64-pc-windows-msvc.zip",
+    "size": 15641577,
+    "sha256": "297b3881fe1adfb922becc2c1613202abb41dc83ea5ff43d472aa087ca1f8683"
+  },
+  "python": "3.12",
+  "python_source": "uv installs CPython from python-build-standalone (github.com/astral-sh/python-build-standalone)",
+  "packages": {
+    "requirements": "requirements/windows-cuda.txt",
+    "uv_pip_flags": "--index-strategy unsafe-best-match --link-mode copy",
+    "approx_download_bytes": 3000000000
+  }
+}
