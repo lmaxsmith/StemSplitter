@@ -1,0 +1,46 @@
+# Line endings: normalize text files in the repo; Windows scripts keep CRLF in checkouts.
+* text=auto
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
+*.iss text eol=crlf
+*.sh  text eol=lf
+
+# Git LFS: binary files that do belong in the repo (artwork, icons, screenshots for docs,
+# small audio test fixtures we made ourselves). Model weights and songs never go in the repo
+# at all (see .gitignore and docs/plan/windows-installer.md, "Licensing decisions").
+
+# Images
+*.bmp  filter=lfs diff=lfs merge=lfs -text
+*.png  filter=lfs diff=lfs merge=lfs -text
+*.jpg  filter=lfs diff=lfs merge=lfs -text
+*.jpeg filter=lfs diff=lfs merge=lfs -text
+*.gif  filter=lfs diff=lfs merge=lfs -text
+*.webp filter=lfs diff=lfs merge=lfs -text
+*.ico  filter=lfs diff=lfs merge=lfs -text
+*.icns filter=lfs diff=lfs merge=lfs -text
+*.psd  filter=lfs diff=lfs merge=lfs -text
+*.xcf  filter=lfs diff=lfs merge=lfs -text
+*.kra  filter=lfs diff=lfs merge=lfs -text
+# Screen recordings for docs
+*.mp4  filter=lfs diff=lfs merge=lfs -text
+*.mov  filter=lfs diff=lfs merge=lfs -text
+*.webm filter=lfs diff=lfs merge=lfs -text
+# Fonts (e.g. for the GUI or installer artwork)
+*.ttf   filter=lfs diff=lfs merge=lfs -text
+*.otf   filter=lfs diff=lfs merge=lfs -text
+*.woff  filter=lfs diff=lfs merge=lfs -text
+*.woff2 filter=lfs diff=lfs merge=lfs -text
+
+# Audio test fixtures: only under tests/fixtures (audio anywhere else is ignored).
+tests/fixtures/**/*.wav  filter=lfs diff=lfs merge=lfs -text
+tests/fixtures/**/*.flac filter=lfs diff=lfs merge=lfs -text
+tests/fixtures/**/*.mp3  filter=lfs diff=lfs merge=lfs -text
+tests/fixtures/**/*.m4a  filter=lfs diff=lfs merge=lfs -text
+tests/fixtures/**/*.ogg  filter=lfs diff=lfs merge=lfs -text
+tests/fixtures/**/*.opus filter=lfs diff=lfs merge=lfs -text
+tests/fixtures/**/*.aif  filter=lfs diff=lfs merge=lfs -text
+tests/fixtures/**/*.aiff filter=lfs diff=lfs merge=lfs -text
+
+# SVG is text: keep it in normal git so diffs stay readable.
+*.svg text

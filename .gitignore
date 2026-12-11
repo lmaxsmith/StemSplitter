@@ -1,0 +1,123 @@
+# ---------- Machine-specific plan notes (paths, never public) ----------
+docs/plan/LOCAL.md
+
+# ---------- Build output ----------
+build/
+dist/
+Output/
+*.exe
+*.msi
+*.msix
+*.dmg
+*.pkg
+*.AppImage
+*.deb
+*.rpm
+*.zip
+*.7z
+*.tar
+*.tar.gz
+*.tgz
+
+# ---------- Model weights and model metadata ----------
+# Never commit models: most have no stated license, and the installer downloads them from
+# their original sources. MODELS.md credits them instead.
+/models/
+*.ckpt
+*.pth
+*.pt
+*.th
+*.onnx
+*.ort
+*.safetensors
+*.bin
+*.h5
+*.pb
+*.tflite
+*.gguf
+*.npz
+*.mlmodel
+*.mlpackage/
+download_checks.json
+*_model_data.json
+model-checksums.json
+
+# ---------- Audio (songs are copyrighted; outputs are huge) ----------
+*.mp3
+*.wav
+*.flac
+*.m4a
+*.aac
+*.aif
+*.aiff
+*.ogg
+*.opus
+*.wma
+*.alac
+*.ape
+*.wv
+*.mka
+# Small fixtures we made ourselves are the exception (stored with Git LFS, see .gitattributes).
+!tests/fixtures/**
+
+# ---------- REAPER projects and their side files ----------
+*.rpp
+*.RPP
+*.rpp-bak
+*.RPP-bak
+*.rpp-undo
+*.RPP-UNDO
+*.reapeaks
+*.reapindex
+AutoSaves/
+Backups/
+Media/
+!tests/fixtures/**
+
+# ---------- Tool run data ----------
+/work/
+/logs/
+*.log
+/Inbox/
+settings.local.json
+
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.ipynb_checkpoints/
+
+# ---------- Secrets and signing (code-signing certificates in future releases) ----------
+.env
+.env.*
+*.pfx
+*.p12
+*.pem
+*.key
+*.cer
+*.spc
+*.pvk
+
+# ---------- Editors, OS, sync tools ----------
+.vscode/
+.idea/
+*.code-workspace
+*.swp
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+*.lnk
+.claude/settings.local.json
+
+# ---------- Scratch ----------
+scratch/
+tmp/
